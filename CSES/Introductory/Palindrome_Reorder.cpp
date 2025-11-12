@@ -14,7 +14,6 @@ int main(){
     // So, simply count all the occurences. Then, if more than 2 characters have odd occurences, then it implies that, no solution.
     // else simply put n/2 characters on a string, and then in the end concat the odd character if any and also the reversed string.
     // For example:
-    // AAAACACBA
 
     // A => 6 , B => 1 , C => 2 
 
